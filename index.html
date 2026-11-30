@@ -11,6 +11,10 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			body { cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'><circle cx='12' cy='12' r='7' fill='rgba(255,255,255,0.25)' stroke='%23222222' stroke-width='2.5'/><line x1='17.5' y1='17.5' x2='24' y2='24' stroke='%23222222' stroke-width='3.5' stroke-linecap='round'/></svg>") 6 6, auto; }
+			a, button, .button, input[type="submit"] { cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'><circle cx='12' cy='12' r='7' fill='rgba(255,255,255,0.25)' stroke='%23b3001b' stroke-width='2.5'/><line x1='17.5' y1='17.5' x2='24' y2='24' stroke='%23b3001b' stroke-width='3.5' stroke-linecap='round'/></svg>") 6 6, pointer; }
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -118,6 +122,12 @@
 							<p>
 								I hold a <strong>Master of Science in Computer Engineering (Data Science)</strong> from San Jose State University and a <strong>Bachelor of Engineering in Computer Engineering</strong> from Gujarat Technological University. My work sits where machine learning meets the people who have to live with its outputs: clinicians, patients, and groups the data does not name well. I am applying to fully funded PhD programs in AI and HCI for Fall 2027.
 							</p>
+							<ul>
+								<li><strong>M.S. Computer Engineering (Data Science)</strong>, San Jose State University, 2018–2020. GPA 3.64.</li>
+								<li><strong>B.E. Computer Engineering</strong>, Gujarat Technological University, 2014–2018. CGPA 8.68/10.</li>
+								<li>Based in San Jose, California. Languages: English and Hindi.</li>
+								<li>ORCID: <a href="https://orcid.org/0009-0001-4951-0736" target="_blank">0009-0001-4951-0736</a></li>
+							</ul>
 							<ul class="actions">
 								<li><a href="generic.html" class="button primary">View CV</a></li>
 							</ul>
@@ -153,7 +163,7 @@
 								<h3>Algorithmic Disparities in Data-Driven Decision Systems</h3>
 								<p><em>Preprints.org, 2026</em></p>
 								<p>
-									I measure group-level error and calibration differences in data-driven decision systems, and ask what can honestly be claimed about a gap when the group behind it is small. On the Adult Income data, the random forest's race gap in error rates was 0.0328, with a confidence interval that nearly touches zero. That is the kind of finding my work is about: a gap that is real in the point estimate and fragile in the evidence.
+									I measure group-level error and calibration differences in data-driven decision systems, and ask what can honestly be claimed about a gap when the group behind it is small. The study uses the Adult Income dataset (45,222 rows) and compares logistic regression (AUC 0.826) with a random forest (AUC 0.858). The random forest's race gap in error rates was 0.0328, with a confidence interval that nearly touches zero [0.0001, 0.0641]. That is the kind of finding my work is about: a gap that is real in the point estimate and fragile in the evidence.
 								</p>
 								<ul class="actions">
 									<li><a href="https://www.preprints.org/manuscript/202603.2252" class="button small" target="_blank">Preprints.org</a></li>
@@ -165,7 +175,7 @@
 								<p><em>TechRxiv Preprint, 2025</em></p>
 								<p><em>Under Review, 2026.</em></p>
 								<p>
-									I compare logistic regression, random forest, gradient boosting, and a decision tree for diabetes prediction on healthcare data, and look at where the models agree, where they differ, and what that means for using them in screening.
+									I compare logistic regression, random forest, gradient boosting (XGBoost), and a decision tree for diabetes prediction on healthcare data, and look at where the models agree, where they differ, and what that means for using them in screening. The random forest performed best (AUC 0.8376), with logistic regression close behind (0.8368) and the decision tree clearly lower (0.7741). A revised version of this manuscript has been submitted to a journal and is under review.
 								</p>
 								<ul class="actions">
 									<li><a href="https://www.techrxiv.org/users/913335/articles/1286852-a-machine-learning-approach-to-predicting-diabetes-using-healthcare-data" class="button small" target="_blank">TechRxiv</a></li>
@@ -206,6 +216,17 @@
 									<li>Diabetes prediction with machine learning: model comparison on healthcare data (TechRxiv, 2025).</li>
 									<li>Algorithmic disparities: group-level error and calibration differences in decision systems (Preprints.org, 2026).</li>
 									<li>MedTrustEval: an evaluation of open-weight language models, with and without retrieval, on medical question answering, including a grounding check on whether answers are supported by the evidence they cite.</li>
+								</ul>
+							</article>
+
+							<article>
+								<h3>MedTrustEval — Evaluating Medical Question Answering</h3>
+								<p><em>Ongoing project, with Justin Jeon | 2025 – Present</em></p>
+								<ul>
+									<li>We evaluate open-weight language models (Llama 3, 8B and 3B, run locally) on medical questions from the MIRAGE benchmark, with and without MedRAG retrieval.</li>
+									<li>The framework measures seven dimensions: accuracy, hallucination, grounding, retrieval quality, citation fidelity, consistency, and calibration, with transparency assessed qualitatively.</li>
+									<li>My part is an automated grounding check: whether each statement in a model's answer is actually supported by the evidence it cites.</li>
+									<li>Where it stands: the pilot and the 8B runs are done. On the 8B model, retrieval did not change accuracy (64% with and without it). The current step is checking the grounding judge against human ratings, before any grounding results are claimed. Not yet published.</li>
 								</ul>
 							</article>
 
